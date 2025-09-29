@@ -1,0 +1,14 @@
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.exe
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.deps.json
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.runtimeconfig.json
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.dll
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\bin\Debug\net9.0\ToDoList.pdb
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.AssemblyInfoInputs.cache
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.AssemblyInfo.cs
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.csproj.CoreCompileInputs.cache
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.dll
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\obj\Debug\net9.0\refint\ToDoList.dll
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.pdb
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\obj\Debug\net9.0\ToDoList.genruntimeconfig.cache
+C:\Users\Vitor Ramos\Desktop\Programação\Projetos\ProjetoToDoList\ToDoList\ToDoList\obj\Debug\net9.0\ref\ToDoList.dll
